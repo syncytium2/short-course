@@ -2780,7 +2780,7 @@ risks in the file.
      and a release nobody can see leaves the door locked behind you. -->
 
 ### Mac/31fce497 — case: the-model-knew-and-did-not-look (blind multi-model eval of a missed published dataset), docs/cases/ new file + one index row
-- **Status:** ACTIVE
+- **Status:** DONE 2026-12-05
 - **Opened:** 2026-12-05
 - **Branch when opened:** `case-the-model-knew-and-did-not-look` — a fact, not an identity; it may move under you
 - **Writes:** <files or folders you will change; "repo only" if nothing outside git>
