@@ -7,8 +7,8 @@
      and the other answers appear as excerpts. the one fact a stranger CAN check is the published dataset,
      linked by its record number. the dataset's authors and their institution are not named in this text,
      because material naming a third party does not enter this repo; but the linked record page names
-     them, so they are identifiable from it. that tension is flagged in the PR for Tony rather than
-     settled here. -->
+     them, so they are identifiable from it. flagged for Tony in PR 12; Tony, 2026-12-05: "keep it".
+     the link stays because it is the one fact a stranger can check. -->
 
 # The model knew, and did not look
 
